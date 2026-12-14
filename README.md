@@ -2,19 +2,9 @@
 
 <p align="center">
 Software Engineering @ ENSA Kénitra<br>
-<a href="https://www.linkedin.com/in/hind-el-moutaouakil-alami-51a6b4299/">LinkedIn</a> · <a href="mailto:elmoutaouakilalamihind@gmail.com">Contact</a>
+<a href="https://www.linkedin.com/in/hind-el-moutaouakil-alami-51a6b4299/">LinkedIn</a> · <a href="mailto:elmoutaouakilalamihind@gmail.com">Email</a>
 </p>
 
-## Selected repositories
-
-<p align="center">
-<a href="https://github.com/hind68/Maison-Verde"><img src="assets/projects/maison-verde.svg" width="48%" alt="Maison Verde — Spring Boot, React, Oracle"></a>
-<a href="https://github.com/hind68/Library_Management"><img src="assets/projects/smart-library.svg" width="48%" alt="Smart Library — Java, JavaFX, MySQL"></a>
-<a href="https://github.com/hind68/Connected_1"><img src="assets/projects/connected.svg" width="48%" alt="CONNECTED — PHP, JavaScript, MySQL"></a>
-<a href="https://github.com/hind68/CityGuide"><img src="assets/projects/cityguide.svg" width="48%" alt="CityGuide — Android, Java"></a>
-</p>
-
-<p align="center"><a href="https://github.com/hind68?tab=repositories">Explore all repositories</a></p>
 
 ## Languages & Tools
 
