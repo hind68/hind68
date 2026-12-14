@@ -4,7 +4,7 @@ I enjoy turning business needs into practical, intuitive software, with attentio
 
 Currently deepening my knowledge of **Java and Spring Boot**.
 
-[LinkedIn](https://www.linkedin.com/in/hind-el-moutaouakil-alami-51a6b4299/) · [Email](mailto:elmoutaouakilalamihind@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-30363D?style=flat&logo=linkedin&logoColor=6BA9E6)](https://www.linkedin.com/in/hind-el-moutaouakil-alami-51a6b4299/) · [![Email](https://img.shields.io/badge/Email-30363D?style=flat&logo=gmail&logoColor=F0B7B7)](mailto:elmoutaouakilalamihind@gmail.com)
 
 ## Languages & Tools
 
